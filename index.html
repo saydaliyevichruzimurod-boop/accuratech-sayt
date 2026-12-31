@@ -1150,7 +1150,7 @@ section { position: relative; }
   .footer-grid { grid-template-columns: 1fr 1fr; gap: 2.5rem; }
 }
 
-@media (max-width: 640px) {
+@media (max-width: 860px) {
   .nav-links, .nav-cta { display: none; }
   .menu-btn {
     display: grid;
@@ -1160,6 +1160,9 @@ section { position: relative; }
     border: 1px solid var(--line);
     border-radius: 50%;
   }
+}
+
+@media (max-width: 640px) {
   .stats-grid { grid-template-columns: 1fr; }
   .stat { border-right: none !important; border-bottom: 1px solid var(--line); }
   .stat:last-child { border-bottom: none; }
